@@ -1,0 +1,11 @@
+{
+  "cam0": "front_wide",
+  "cam1": "front_narrow",
+  "cam3": "back",
+  "cam8": "left_front",
+  "cam9": "left_back",
+  "cam10": "right_front",
+  "cam11": "right_back",
+  "cam12": "front_wide_0",
+  "cam13": "front_narrow_0"
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='utf-8'>
+<title>3D/2D 可视化结果</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+h1 { color: #333; }
+.stats { background: white; padding: 15px; border-radius: 5px; margin-bottom: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 20px; }
+.card { background: white; border-radius: 5px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.1); transition: transform 0.2s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: auto; display: block; }
+.card .info { padding: 10px; font-size: 12px; color: #666; }
+</style>
+</head>
+<body>
+<h1>3D/2D 可视化结果 (17 张)</h1>
+<div class='stats'>
+<p><strong>处理统计:</strong></p>
+<p>成功处理: 17</p>
+<p>失败处理: 483</p>
+<p>总计: 17</p>
+<p><strong>相机类型分布:</strong></p>
+<p>pinhole_camera: 17</p>
+<p><strong>投影方法分布:</strong></p>
+<p>reconstructed: 17</p>
+</div>
+<div class='stats'>
+<p><strong>图例说明:</strong></p>
+<p>• <span style='color:red'>红色</span>: 直接使用corners2d</p>
+<p>• <span style='color:green'>绿色</span>: 重建3D框并投影</p>
+<p>• <span style='color:blue'>蓝色</span>: 类别边界框</p>
+</div>
+<div class='grid'>
+
+            <div class='card'>
+                <img src='sample_000086.jpg' alt='sample_000086.jpg'>
+                <div class='info'>sample_000086.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000088.jpg' alt='sample_000088.jpg'>
+                <div class='info'>sample_000088.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000092.jpg' alt='sample_000092.jpg'>
+                <div class='info'>sample_000092.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000126.jpg' alt='sample_000126.jpg'>
+                <div class='info'>sample_000126.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000128.jpg' alt='sample_000128.jpg'>
+                <div class='info'>sample_000128.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000130.jpg' alt='sample_000130.jpg'>
+                <div class='info'>sample_000130.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000132.jpg' alt='sample_000132.jpg'>
+                <div class='info'>sample_000132.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000134.jpg' alt='sample_000134.jpg'>
+                <div class='info'>sample_000134.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000136.jpg' alt='sample_000136.jpg'>
+                <div class='info'>sample_000136.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000138.jpg' alt='sample_000138.jpg'>
+                <div class='info'>sample_000138.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000180.jpg' alt='sample_000180.jpg'>
+                <div class='info'>sample_000180.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000182.jpg' alt='sample_000182.jpg'>
+                <div class='info'>sample_000182.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000186.jpg' alt='sample_000186.jpg'>
+                <div class='info'>sample_000186.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000204.jpg' alt='sample_000204.jpg'>
+                <div class='info'>sample_000204.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000216.jpg' alt='sample_000216.jpg'>
+                <div class='info'>sample_000216.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000260.jpg' alt='sample_000260.jpg'>
+                <div class='info'>sample_000260.jpg</div>
+            </div>
+            
+
+            <div class='card'>
+                <img src='sample_000392.jpg' alt='sample_000392.jpg'>
+                <div class='info'>sample_000392.jpg</div>
+            </div>
+            
+</div>
+</body>
+</html>

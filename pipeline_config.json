@@ -1,0 +1,54 @@
+{
+  "data_root": "/samplepics/yrfs_ground_truth/260324_13/",
+
+  "output": {
+    "root": "/xyli/lxy/baidu_data_pipline",
+    "final_json": "new_baidu_train_new_class_{batch_id}_new_f2.json",
+    "final_json_l2": "new_baidu_train_new_class_{batch_id}_new_f2_l2.json",
+    "final_json_cam13": "new_baidu_train_new_class_{batch_id}_new_f2_cam13.json",
+    "cam13_images_root": "/defaultShare/3D_Datasets/baidu_3D_2M",
+    "cam13_images_dir": "{batch_id}_2M",
+    "keep_intermediates": false
+  },
+
+  "step2": {
+    "motion_comp": {
+      "enabled": true,
+      "process_cam_dirs": ["cam12", "cam13"],
+      "async_cam_dirs": ["cam12", "cam13"],
+      "max_async_dt_s": 0.09,
+      "dt_scale": 1.0
+    }
+  },
+
+  "step6_cam13": {
+    "enabled": true,
+    "keep_cam_keyword": "cam0",
+    "yaw_deg": 0.0,
+    "pitch_deg": 5.0,
+    "roll_deg": 0.0,
+    "cx_offset": 0.0,
+    "cy_offset": 0.0,
+    "focal_scale": 1.0
+  },
+
+  "tools": {
+    "cam_map_json": "/xyli/lxy/baidu_data_pipline/cam_map.json",
+    "vpt_script": "/defaultShare/data_closing/reps/mmdetectionv3.2/scripts/example/user_gdino_v2.0.0_vpt.sh",
+    "vpt_old_img_dir": "",
+    "vpt_old_xml_dir": "",
+    "info_json_override": ""
+  },
+
+  "options": {
+    "cpus": 16,
+    "gpus": [0, 1],
+    "workers": 16,
+    "iou_min": 0.30,
+    "require_xml_match": true,
+    "force_step4": false
+  },
+
+  "python": "python"
+}
+
